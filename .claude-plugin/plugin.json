@@ -1,0 +1,21 @@
+{
+  "name": "claude-memory",
+  "version": "1.0.0",
+  "description": "语义记忆系统：BM25 检索 + 自动捕获 + 分级 decay，让 Claude Code 跨会话记住上下文",
+  "author": {
+    "name": "刘易",
+    "email": "liuyi@fudan.edu.cn"
+  },
+  "homepage": "https://github.com/your-org/claude-memory",
+  "repository": "https://github.com/your-org/claude-memory",
+  "license": "MIT",
+  "keywords": [
+    "memory",
+    "semantic-search",
+    "auto-capture",
+    "knowledge-graph",
+    "claude-code"
+  ],
+  "skills": "./skills/",
+  "hooks": "./hooks/"
+}
