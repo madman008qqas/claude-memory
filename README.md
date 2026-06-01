@@ -5,7 +5,7 @@
 ## 安装
 
 ```bash
-git clone https://github.com/your-org/claude-memory.git
+git clone https://github.com/madman008qqas/claude-memory.git
 cd claude-memory
 bash setup.sh
 ```
